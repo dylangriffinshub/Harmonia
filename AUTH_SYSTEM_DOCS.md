@@ -1,4 +1,4 @@
-# Musica Authentication System Documentation
+# Harmonia Authentication System Documentation
 
 ## Overview
 This is a complete authentication system combining Redux, Context API, and React Native form state management.
@@ -108,7 +108,7 @@ Navigation Change (App.js RootNavigator)
 - Loading state during auth
 - Error display
 - Link to signup page
-- Spotify-like dark theme (Musica branding)
+- Spotify-like dark theme (Harmonia branding)
 
 ### SignUpScreen
 - Additional display name field
@@ -200,7 +200,7 @@ export const loginAsync = createAsyncThunk(
 ## File Structure
 
 ```
-Musica/
+Harmonia/
 ├── store/
 │   ├── index.js (Redux store configuration)
 │   └── slices/
@@ -226,4 +226,4 @@ Musica/
 ✅ **Password Strength** - Visual indicator on signup
 ✅ **Password Confirmation** - Matching validation
 ✅ **Session Expiry** - 7-day auto-logout
-✅ **Dark Theme** - Spotify-like Musica branding
+✅ **Dark Theme** - Spotify-like Harmonia branding

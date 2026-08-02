@@ -1,8 +1,8 @@
-# 🎵 Musica
+# 🎵 Harmonia
 
-A modern, cross-platform music discovery application built with **React Native** and **Expo**. 
+A premium, cross-platform music discovery application built with **React Native** and **Expo**. 
 
-Musica features a complex navigation structure (Drawer + Tabs + Stack) and a global state management system for managing favorite tracks.
+Harmonia features a sophisticated navigation structure (Drawer + Tabs + Stack) and an advanced global state management system for curating your favorite tracks.
 
 ## ✨ Features
 
@@ -33,8 +33,8 @@ Follow these steps to run the project locally.
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/musica.git](https://github.com/your-username/musica.git)
-    cd musica
+    git clone [https://github.com/your-username/harmonia.git](https://github.com/your-username/harmonia.git)
+    cd harmonia
     ```
 
 2.  **Install dependencies:**

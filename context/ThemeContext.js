@@ -45,7 +45,7 @@ export const ThemeProvider = ({ children }) => {
     let isMounted = true;
     const loadThemePreference = async () => {
       try {
-        const savedTheme = await AsyncStorage.getItem('@musica_theme');
+        const savedTheme = await AsyncStorage.getItem('@harmonia_theme');
         if (savedTheme && isMounted) {
           setIsDarkMode(JSON.parse(savedTheme));
         }
@@ -79,7 +79,7 @@ export const ThemeProvider = ({ children }) => {
     try {
       const newTheme = !isDarkMode;
       setIsDarkMode(newTheme);
-      await AsyncStorage.setItem('@musica_theme', JSON.stringify(newTheme));
+      await AsyncStorage.setItem('@harmonia_theme', JSON.stringify(newTheme));
     } catch (error) {
       console.warn('Failed to save theme preference', error);
     }

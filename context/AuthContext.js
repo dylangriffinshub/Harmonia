@@ -11,8 +11,8 @@ import {
   clearSuccess,
 } from '../store/slices/authSlice';
 
-const AUTH_STORAGE_KEY = '@musica_auth';
-const AUTH_EXPIRY_KEY = '@musica_auth_expiry';
+const AUTH_STORAGE_KEY = '@harmonia_auth';
+const AUTH_EXPIRY_KEY = '@harmonia_auth_expiry';
 
 const AuthContext = createContext(null);
 

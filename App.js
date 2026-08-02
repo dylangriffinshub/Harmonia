@@ -126,7 +126,7 @@ function MainApp() {
       <Drawer.Screen
         name="HomeTabs"
         component={MainTabs}
-        options={{ title: "Musica 🎵" }}
+        options={{ title: "Harmonia 🎵" }}
       />
       <Drawer.Screen name="Settings" component={SettingsScreen} />
       <Drawer.Screen name="Liked Songs" component={LikedSongs} />

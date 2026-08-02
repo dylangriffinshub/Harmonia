@@ -2,7 +2,7 @@
 
 ## 🚀 Executive Summary
 
-Your Musica app uses a **3-layer state management system**:
+Your Harmonia app uses a **3-layer state management system**:
 
 1. **Redux** - Global auth state (login/signup)
 2. **Context API** - Shared state without prop drilling (auth, liked songs)
@@ -190,8 +190,8 @@ export const AuthProvider = ({ children }) => {
   useEffect(() => {
     const loadStoredAuth = async () => {
       try {
-        const stored = await AsyncStorage.getItem('@musica_auth');
-        const expiry = await AsyncStorage.getItem('@musica_auth_expiry');
+        const stored = await AsyncStorage.getItem('@harmonia_auth');
+        const expiry = await AsyncStorage.getItem('@harmonia_auth_expiry');
         
         if (stored && expiry && new Date().getTime() < parseInt(expiry)) {
           const { user, token } = JSON.parse(stored);
@@ -532,7 +532,7 @@ await dispatch(loginAsync({ email, password }));
 ## 💾 File Locations
 
 ```
-Musica/
+Harmonia/
 ├── store/
 │   ├── index.js                          ← Redux store setup
 │   └── slices/

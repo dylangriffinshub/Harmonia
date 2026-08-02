@@ -6,7 +6,7 @@ let db = null;
 if (Platform.OS !== 'web') {
   try {
     const SQLite = require('expo-sqlite');
-    db = SQLite.openDatabaseSync('musica.db');
+    db = SQLite.openDatabaseSync('harmonia.db');
   } catch (error) {
     console.error('Failed to open database:', error);
   }
